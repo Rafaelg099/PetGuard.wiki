@@ -1,4 +1,5 @@
 HU1: Registro de mascota para adopción
+
 Como trabajador de refugio,
 quiero registrar una mascota con fotos y su historia,
 para que pueda ser vista por potenciales adoptantes.
@@ -10,6 +11,7 @@ Criterios de aceptación:
 * El registro incluye si la mascota está vacunada o esterilizada.
 
 HU2: Postulación para adopción
+
 Como usuario interesado,
 quiero postularme para adoptar una mascota,
 para ofrecerle un hogar responsable.
@@ -22,7 +24,8 @@ Criterios de aceptación:
 
 
 HU3: Reporte de mascota perdida
-Como ciudadano,
+
+Como usuario,
 quiero reportar que perdí a mi mascota,
 para que otras personas puedan ayudar a encontrarla.
 
@@ -33,6 +36,7 @@ Criterios de aceptación:
 * Se puede actualizar el estado si la mascota es encontrada.
 
 HU4: Cruce de reportes
+
 Como usuario,
 quiero que el sistema me avise si alguien reporta una mascota similar a la mía,
 para poder recuperarla rápidamente.
