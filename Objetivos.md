@@ -4,7 +4,7 @@ Desarrollar una plataforma web que centralice la gestión de mascotas en adopci�
 
 
 Objetivos específicos
-* * Permitir a refugios registrar mascotas disponibles para adopción.
+*  Permitir a refugios registrar mascotas disponibles para adopción.
 
 * Facilitar que ciudadanos publiquen reportes de animales perdidos o encontrados.
 
